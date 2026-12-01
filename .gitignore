@@ -6,3 +6,5 @@ hhm/
 hhr/
 .venv/
 .idea/
+data/
+*.zip
